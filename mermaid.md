@@ -74,11 +74,11 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    A --> B          %% 實線箭頭
-    C --- D          %% 實線無箭頭
-    E -.-> F         %% 虛線箭頭
-    G ==> H          %% 粗線箭頭
-    I -- 標籤 --> J  %% 帶文字的連線
+    A --> B 
+    C --- D 
+    E -.-> F     
+    G ==> H 
+    I -- 標籤 --> J
 ```
 
 | 語法 | 樣式 |
